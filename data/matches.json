@@ -2,7 +2,7 @@
   "meta": {
     "product": "AI足球赛事研判指挥舱 HTML授权版",
     "modelName": "Local AI 5.5",
-    "generatedAt": "2026-12-26T03:47:24+08:00",
+    "generatedAt": "2026-12-26T07:56:20+08:00",
     "source": "500彩票网竞彩日常更新 + Interwetten五年历史画像",
     "matchCount": 13,
     "baseHistorySample": 21138,
@@ -14,7 +14,7 @@
       "status": "success",
       "historyRows": 5159,
       "warnings": [
-        "13场实时情报使用保留或降级数据：埃弗顿vs桑德兰、热刺vs伯恩茅斯、西悉尼vs纽喷气机、维拉vs利兹联",
+        "13场实时情报使用保留或降级数据：埃弗顿vs桑德兰、维拉vs利兹联、西悉尼vs纽喷气机、热刺vs伯恩茅斯",
         "500完整赛事目录更新失败，已保留上一版：<urlopen error [Errno 111] Connection refused>"
       ]
     },
@@ -14654,7 +14654,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 1.49,
           "draw": 4.4,
@@ -14692,7 +14692,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.49,
@@ -14812,7 +14812,7 @@
         },
         "shape": "1.95/3.2/3.18",
         "movement": "主胜降0.08 · 平局不变 · 客胜升0.18",
-        "movementCombo": "相对初始：主胜降0.08 · 平局不变 · 客胜升0.18；较上次：主胜降0.05 · 平局不变 · 客胜升0.12",
+        "movementCombo": "相对初始：主胜降0.08 · 平局不变 · 客胜升0.18；较上次：主胜不变 · 平局不变 · 客胜不变",
         "favorite": "主胜",
         "favoriteOdds": 1.95,
         "favoriteChange": "降0.08",
@@ -14822,9 +14822,9 @@
         "dropSide": "主胜",
         "dropBucket": "降0.08",
         "previous": {
-          "home": 2.0,
+          "home": 1.95,
           "draw": 3.2,
-          "away": 3.06
+          "away": 3.18
         },
         "deltaFromInitial": {
           "home": -0.08,
@@ -14832,9 +14832,9 @@
           "away": 0.18
         },
         "deltaFromPrevious": {
-          "home": -0.05,
+          "home": 0.0,
           "draw": 0.0,
-          "away": 0.12
+          "away": 0.0
         },
         "movementMagnitude": 0.18
       },
@@ -15096,15 +15096,15 @@
         {
           "name": "变盘锁定Agent",
           "status": "已执行",
-          "signal": "改判：主胜→平局",
-          "score": 94,
-          "view": "最大SP变化0.18、归一化概率变化1.7%，并获3席独立核心Agent支持，主判由主胜改为平局。"
+          "signal": "稳定：平局",
+          "score": 86,
+          "view": "最新赔率复核后仍维持平局，方向未发生改判。"
         }
       ],
       "analysisTracking": {
-        "status": "changed",
+        "status": "steady",
         "firstSeenAt": "2026-12-24T14:10:43+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 2.03,
           "draw": 3.2,
@@ -15142,7 +15142,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.95,
@@ -15170,7 +15170,7 @@
           "overUnder": "小2.5球倾向",
           "upsetScore": 0.66,
           "accepted": true,
-          "reason": "最大SP变化0.18、归一化概率变化1.7%，并获3席独立核心Agent支持，主判由主胜改为平局。"
+          "reason": "最新赔率复核后仍维持平局，方向未发生改判。"
         },
         "locked": false,
         "lockedAt": "",
@@ -15185,23 +15185,19 @@
           }
         },
         "change": {
-          "meaningful": true,
-          "recommendationChanged": true,
+          "meaningful": false,
+          "recommendationChanged": false,
           "accepted": true,
-          "oldPrimary": "主胜",
+          "oldPrimary": "平局",
           "newPrimary": "平局",
-          "supportCount": 3,
-          "supportAgents": [
-            "概率模型Agent",
-            "比分结构Agent",
-            "球队画像Agent"
-          ],
-          "maxOddsMove": 0.18,
-          "maxImpliedMove": 0.0172,
+          "supportCount": 0,
+          "supportAgents": [],
+          "maxOddsMove": 0.0,
+          "maxImpliedMove": 0.0,
           "oddsThreshold": 0.1,
           "impliedThreshold": 0.025,
           "requiredCoreSupports": 2,
-          "reason": "最大SP变化0.18、归一化概率变化1.7%，并获3席独立核心Agent支持，主判由主胜改为平局。"
+          "reason": "最新赔率复核后仍维持平局，方向未发生改判。"
         },
         "snapshots": [
           {
@@ -15328,7 +15324,7 @@
         },
         "shape": "1.64/3.25/4.5",
         "movement": "主胜升0.03 · 平局降0.05 · 客胜降0.15",
-        "movementCombo": "相对初始：主胜升0.03 · 平局降0.05 · 客胜降0.15；较上次：主胜升0.03 · 平局降0.05 · 客胜降0.15",
+        "movementCombo": "相对初始：主胜升0.03 · 平局降0.05 · 客胜降0.15；较上次：主胜不变 · 平局不变 · 客胜不变",
         "favorite": "主胜",
         "favoriteOdds": 1.64,
         "favoriteChange": "升0.03",
@@ -15338,9 +15334,9 @@
         "dropSide": "客胜",
         "dropBucket": "降0.15",
         "previous": {
-          "home": 1.61,
-          "draw": 3.3,
-          "away": 4.65
+          "home": 1.64,
+          "draw": 3.25,
+          "away": 4.5
         },
         "deltaFromInitial": {
           "home": 0.03,
@@ -15348,9 +15344,9 @@
           "away": -0.15
         },
         "deltaFromPrevious": {
-          "home": 0.03,
-          "draw": -0.05,
-          "away": -0.15
+          "home": 0.0,
+          "draw": 0.0,
+          "away": 0.0
         },
         "movementMagnitude": 0.15
       },
@@ -15621,7 +15617,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-24T14:10:43+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 1.61,
           "draw": 3.3,
@@ -15659,7 +15655,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.64,
@@ -16102,7 +16098,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-24T14:10:43+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 2.05,
           "draw": 3.25,
@@ -16140,7 +16136,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 2.08,
@@ -16611,7 +16607,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-24T14:10:43+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 4.3,
           "draw": 3.85,
@@ -16649,7 +16645,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 4.5,
@@ -17098,7 +17094,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-24T14:10:43+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 5.9,
           "draw": 4.5,
@@ -17136,7 +17132,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 5.65,
@@ -17581,7 +17577,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-24T14:10:43+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 3.7,
           "draw": 3.8,
@@ -17619,7 +17615,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 3.86,
@@ -18064,7 +18060,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 1.76,
           "draw": 3.3,
@@ -18102,7 +18098,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.76,
@@ -18512,7 +18508,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 1.66,
           "draw": 3.92,
@@ -18550,7 +18546,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.66,
@@ -18964,7 +18960,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 4.55,
           "draw": 4.1,
@@ -19002,7 +18998,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 4.55,
@@ -19418,7 +19414,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 1.73,
           "draw": 3.25,
@@ -19456,7 +19452,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.73,
@@ -19869,7 +19865,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 1.95,
           "draw": 3.35,
@@ -19907,7 +19903,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 1.91,
@@ -20358,7 +20354,7 @@
       "analysisTracking": {
         "status": "steady",
         "firstSeenAt": "2026-12-25T13:52:41+08:00",
-        "updatedAt": "2026-12-26T03:47:24+08:00",
+        "updatedAt": "2026-12-26T07:56:19+08:00",
         "initialOdds": {
           "home": 6.9,
           "draw": 4.55,
@@ -20396,7 +20392,7 @@
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
         },
         "latest": {
-          "at": "2026-12-26T03:47:24+08:00",
+          "at": "2026-12-26T07:56:19+08:00",
           "stage": "latest",
           "odds": {
             "home": 6.9,
