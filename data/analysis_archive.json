@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:52:42+08:00",
+  "updatedAt": "2026-12-25T21:37:27+08:00",
   "matches": [
     {
       "id": "500-1420567",
@@ -67,7 +67,7 @@
         "decisionMode": "base",
         "analysis": "水晶宫对阿森纳的主线比较清楚，客胜不是因为赔率更低才被选中，而是强弱、节奏和比分结构给出了同向证据。客队的有效进攻和抗压结构更占优，主队的主场身份不足以单独扭转判断。\n平局没有形成两席以上本地核心共识，反对方主要来自概率模型Agent、赔率参考Agent、强弱差Agent、排名差Agent。Interwetten与500的平赔只记作参考票，不会单独把结论改成防平。\n落到执行层，联赛历史画像1917场与Poisson比分矩阵把两个首选比分收敛到0-1、0-2；预期总进球2.55，对应小2.5球倾向。最终口径为客胜，信心90/100，爆冷压力约41.4%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -100,8 +100,8 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
           "home": 6.9,
           "draw": 4.55,
@@ -128,7 +128,7 @@
         "overUnder": "小2.5球倾向",
         "upsetScore": 0.4136739492526649,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持客胜，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -175,9 +175,9 @@
         "away": 1.29
       },
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "changeReason": "最新赔率复核后仍维持客胜，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -196,24 +196,24 @@
       "marketPrimary": "主胜",
       "decisionMode": "base",
       "cover": "主胜",
-      "confidence": 74,
+      "confidence": 75,
       "recommendationTier": "谨慎",
       "portfolioEligible": false,
       "bestScores": [
         {
           "score": "1-0",
-          "probability": 0.1415,
+          "probability": 0.1432,
           "script": "主方向脚本"
         },
         {
           "score": "2-0",
-          "probability": 0.1124,
+          "probability": 0.1151,
           "script": "主方向脚本"
         }
       ],
       "coldScores": [],
       "overUnder": "小2.5球倾向",
-      "upsetScore": 0.5460435636128377,
+      "upsetScore": 0.5394167577194098,
       "upsetRoundtable": {
         "bold": false,
         "level": "none",
@@ -230,11 +230,11 @@
           "球队反向Agent",
           "比分反转Agent"
         ],
-        "consensusScore": 0.55,
-        "confidence": 53,
+        "consensusScore": 0.2,
+        "confidence": 51,
         "reasons": [
-          "基础概率28.8%",
-          "与热门差距16.3%"
+          "基础概率28.1%",
+          "与热门差距17.7%"
         ],
         "bookmakerRole": "赔率公司只能提供热门基线，不能否决独立冷门共识"
       },
@@ -243,15 +243,15 @@
         "primary": "主胜",
         "secondary": "主胜",
         "cover": "主胜",
-        "confidence": 74,
+        "confidence": 75,
         "overUnder": "小2.5球倾向",
         "mainScores": "1-0、2-0",
         "coldScores": "",
-        "probabilityLine": "主胜45.0% · 平局26.2% · 客胜28.8%",
+        "probabilityLine": "主胜45.7% · 平局26.2% · 客胜28.1%",
         "decisionMode": "base",
-        "analysis": "圆桌最后把主胜放在第一顺位，这是各席证据交叉后的选择，不是照抄任何一家公司的推荐。\n本地圆桌认为平局有一定讨论价值，但只有1个核心席位支持，未达到正式防平门槛。支持方为比分结构Agent，没有强反对票，所以只保留观察，不机械塞进最终选择。Interwetten与500的平赔仍只是一张参考票。\n落到执行层，联赛历史画像1917场与Poisson比分矩阵把两个首选比分收敛到1-0、2-0；预期总进球2.42，对应小2.5球倾向。最终口径为主胜，信心74/100，爆冷压力约54.6%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
+        "analysis": "圆桌最后把主胜放在第一顺位，这是各席证据交叉后的选择，不是照抄任何一家公司的推荐。\n本地圆桌认为平局有一定讨论价值，但只有1个核心席位支持，未达到正式防平门槛。支持方为比分结构Agent，没有强反对票，所以只保留观察，不机械塞进最终选择。Interwetten与500的平赔仍只是一张参考票。\n落到执行层，联赛历史画像1917场与Poisson比分矩阵把两个首选比分收敛到1-0、2-0；预期总进球2.42，对应小2.5球倾向。最终口径为主胜，信心75/100，爆冷压力约53.9%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -284,35 +284,35 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
-          "home": 1.95,
+          "home": 1.91,
           "draw": 3.35,
-          "away": 3.05
+          "away": 3.15
         },
         "primary": "主胜",
         "candidatePrimary": "主胜",
         "cover": "主胜",
-        "confidence": 74,
+        "confidence": 75,
         "decisionMode": "base",
         "bestScores": [
           {
             "score": "1-0",
-            "probability": 0.1415,
+            "probability": 0.1432,
             "script": "主方向脚本"
           },
           {
             "score": "2-0",
-            "probability": 0.1124,
+            "probability": 0.1151,
             "script": "主方向脚本"
           }
         ],
         "coldScores": [],
         "overUnder": "小2.5球倾向",
-        "upsetScore": 0.5460435636128377,
+        "upsetScore": 0.5394167577194098,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持主胜，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -346,6 +346,37 @@
           "upsetScore": 0.5460435636128377,
           "accepted": true,
           "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        },
+        {
+          "at": "2026-12-25T21:37:26+08:00",
+          "stage": "latest",
+          "odds": {
+            "home": 1.91,
+            "draw": 3.35,
+            "away": 3.15
+          },
+          "primary": "主胜",
+          "candidatePrimary": "主胜",
+          "cover": "主胜",
+          "confidence": 75,
+          "decisionMode": "base",
+          "bestScores": [
+            {
+              "score": "1-0",
+              "probability": 0.1432,
+              "script": "主方向脚本"
+            },
+            {
+              "score": "2-0",
+              "probability": 0.1151,
+              "script": "主方向脚本"
+            }
+          ],
+          "coldScores": [],
+          "overUnder": "小2.5球倾向",
+          "upsetScore": 0.5394167577194098,
+          "accepted": true,
+          "reason": "最新赔率复核后仍维持主胜，方向未发生改判。"
         }
       ],
       "oddsInitial": {
@@ -354,14 +385,14 @@
         "away": 3.05
       },
       "oddsLatest": {
-        "home": 1.95,
+        "home": 1.91,
         "draw": 3.35,
-        "away": 3.05
+        "away": 3.15
       },
-      "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "oddsMovement": "相对初始：主胜降0.04 · 平局不变 · 客胜升0.10；较上次：主胜降0.04 · 平局不变 · 客胜升0.10",
+      "changeReason": "最新赔率复核后仍维持主胜，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -436,7 +467,7 @@
         "decisionMode": "bold-cold",
         "analysis": "这场不跟低赔走。基础概率仍把主胜放在前面，但本地冷门圆桌最终把主判改成平局，这是主动观点，不是模糊防守。\n冷门主张得到2个核心席支持，支持方为概率模型Agent、比分结构Agent、赔率参考Agent；反对方为排名差Agent。圆桌接受这是一笔高波动判断，因此错了也保留完整复盘轨迹，不把观点退回低赔正路。\n平局不再只是“防一下”，而是从风险层升为最终主判。基础平局概率26.7%，但2个核心席认为热门优势不足以兑现。\n落到执行层，联赛历史画像987场与Poisson比分矩阵把两个首选比分收敛到1-1、1-0；预期总进球2.49，对应小2.5球倾向。最终口径为平局，防主胜，信心54/100，爆冷压力约66.0%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -469,8 +500,8 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
           "home": 1.73,
           "draw": 3.25,
@@ -497,7 +528,7 @@
         "overUnder": "小2.5球倾向",
         "upsetScore": 0.66,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持平局，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -544,9 +575,9 @@
         "away": 3.95
       },
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "changeReason": "最新赔率复核后仍维持平局，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -620,7 +651,7 @@
         "decisionMode": "base",
         "analysis": "考文垂对切尔西当前更偏向客胜，但优势还没有大到可以把另一条比赛路线删掉。客队的有效进攻和抗压结构更占优，主队的主场身份不足以单独扭转判断。\n平局没有形成两席以上本地核心共识，反对方主要来自概率模型Agent、赔率参考Agent。Interwetten与500的平赔只记作参考票，不会单独把结论改成防平。\n落到执行层，联赛历史画像1917场与Poisson比分矩阵把两个首选比分收敛到0-1、1-2；预期总进球2.68，对应2/3球临界。最终口径为客胜，信心83/100，爆冷压力约48.4%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -653,8 +684,8 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
           "home": 4.55,
           "draw": 4.1,
@@ -681,7 +712,7 @@
         "overUnder": "2/3球临界",
         "upsetScore": 0.4838158786995439,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持客胜，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -728,9 +759,9 @@
         "away": 1.48
       },
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "changeReason": "最新赔率复核后仍维持客胜，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -803,7 +834,7 @@
         "decisionMode": "base",
         "analysis": "这场需要把主线和风险线分开看：主线仍是主胜，同时承认比赛存在转折空间。主队更有条件掌握推进节奏，真正要验证的是领先后能否持续压住客队反击。\n平局没有形成两席以上本地核心共识，反对方主要来自赔率参考Agent。Interwetten与500的平赔只记作参考票，不会单独把结论改成防平。\n落到执行层，联赛历史画像603场与Poisson比分矩阵把两个首选比分收敛到1-0、2-0；预期总进球2.43，对应小2.5球倾向。最终口径为主胜，信心70/100，爆冷压力约52.9%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -836,8 +867,8 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
           "home": 1.66,
           "draw": 3.92,
@@ -864,7 +895,7 @@
         "overUnder": "小2.5球倾向",
         "upsetScore": 0.5289157790604686,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持主胜，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -911,9 +942,9 @@
         "away": 3.55
       },
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "changeReason": "最新赔率复核后仍维持主胜，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -988,7 +1019,7 @@
         "decisionMode": "base",
         "analysis": "这场需要把主线和风险线分开看：主线仍是主胜，同时承认比赛存在转折空间。主队更有条件掌握推进节奏，真正要验证的是领先后能否持续压住客队反击。\n本地圆桌认为平局有一定讨论价值，但只有1个核心席位支持，未达到正式防平门槛。支持方为比分结构Agent，没有强反对票，所以只保留观察，不机械塞进最终选择。Interwetten与500的平赔仍只是一张参考票。\n落到执行层，联赛历史画像603场与Poisson比分矩阵把两个首选比分收敛到1-0、0-1；预期总进球2.42，对应小2.5球倾向。最终口径为主胜，防客胜，信心76/100，爆冷压力约55.1%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -1021,8 +1052,8 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
           "home": 1.76,
           "draw": 3.3,
@@ -1049,7 +1080,7 @@
         "overUnder": "小2.5球倾向",
         "upsetScore": 0.5511713703316709,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持主胜，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -1096,9 +1127,9 @@
         "away": 3.73
       },
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "changeReason": "最新赔率复核后仍维持主胜，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -1206,7 +1237,7 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
+        "at": "2026-12-25T21:37:26+08:00",
         "stage": "latest",
         "odds": {
           "home": 3.86,
@@ -1314,7 +1345,7 @@
       "oddsMovement": "相对初始：主胜升0.16 · 平局不变 · 客胜降0.03；较上次：主胜不变 · 平局不变 · 客胜不变",
       "changeReason": "最新赔率复核后仍维持客胜，方向未发生改判。",
       "createdAt": "2026-12-24T14:10:43+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -1420,7 +1451,7 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
+        "at": "2026-12-25T21:37:26+08:00",
         "stage": "latest",
         "odds": {
           "home": 5.65,
@@ -1525,10 +1556,10 @@
         "draw": 4.4,
         "away": 1.36
       },
-      "oddsMovement": "相对初始：主胜降0.25 · 平局降0.10 · 客胜升0.02；较上次：主胜降0.25 · 平局降0.10 · 客胜升0.02",
+      "oddsMovement": "相对初始：主胜降0.25 · 平局降0.10 · 客胜升0.02；较上次：主胜不变 · 平局不变 · 客胜不变",
       "changeReason": "最新赔率复核后仍维持客胜，方向未发生改判。",
       "createdAt": "2026-12-24T14:10:43+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -1633,7 +1664,7 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
+        "at": "2026-12-25T21:37:26+08:00",
         "stage": "latest",
         "odds": {
           "home": 1.61,
@@ -1710,7 +1741,7 @@
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
       "changeReason": "最新赔率复核后仍维持平局，方向未发生改判。",
       "createdAt": "2026-12-24T14:10:43+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -1735,12 +1766,12 @@
       "bestScores": [
         {
           "score": "0-1",
-          "probability": 0.074,
+          "probability": 0.0749,
           "script": "主方向脚本"
         },
         {
           "score": "1-0",
-          "probability": 0.1177,
+          "probability": 0.1168,
           "script": "防冷脚本"
         }
       ],
@@ -1764,8 +1795,8 @@
         "consensusScore": 2.6,
         "confidence": 64,
         "reasons": [
-          "基础概率31.2%",
-          "与热门差距10.2%",
+          "基础概率31.7%",
+          "与热门差距9.3%",
           "双方球队画像给反向结果42.7%"
         ],
         "bookmakerRole": "赔率公司只能提供热门基线，不能否决独立冷门共识"
@@ -1779,7 +1810,7 @@
         "overUnder": "小2.5球倾向",
         "mainScores": "0-1、1-0",
         "coldScores": "",
-        "probabilityLine": "主胜41.4% · 平局27.4% · 客胜31.2%",
+        "probabilityLine": "主胜40.9% · 平局27.4% · 客胜31.7%",
         "decisionMode": "bold-cold",
         "analysis": "这场允许冷门席真正拍板。系统承认主胜是市场热门，同时认为客胜的赛制、结构和反转证据更值得冒险。\n冷门主张得到2个核心席支持，支持方为概率分歧Agent、球队反向Agent、联赛反热门Agent；反对方为没有形成强反对席。圆桌接受这是一笔高波动判断，因此错了也保留完整复盘轨迹，不把观点退回低赔正路。\n本地圆桌认为平局有一定讨论价值，但只有0个核心席位支持，未达到正式防平门槛。支持方为赔率参考Agent，没有强反对票，所以只保留观察，不机械塞进最终选择。Interwetten与500的平赔仍只是一张参考票。\n落到执行层，联赛历史画像1917场与Poisson比分矩阵把两个首选比分收敛到0-1、1-0；预期总进球2.61，对应小2.5球倾向。最终口径为客胜，防主胜，信心64/100，爆冷压力约66.0%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
@@ -1816,12 +1847,12 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
+        "at": "2026-12-25T21:37:26+08:00",
         "stage": "latest",
         "odds": {
-          "home": 2.05,
+          "home": 2.08,
           "draw": 3.15,
-          "away": 2.99
+          "away": 2.93
         },
         "primary": "客胜",
         "candidatePrimary": "客胜",
@@ -1831,12 +1862,12 @@
         "bestScores": [
           {
             "score": "0-1",
-            "probability": 0.074,
+            "probability": 0.0749,
             "script": "主方向脚本"
           },
           {
             "score": "1-0",
-            "probability": 0.1177,
+            "probability": 0.1168,
             "script": "防冷脚本"
           }
         ],
@@ -1909,6 +1940,37 @@
           "upsetScore": 0.66,
           "accepted": true,
           "reason": "最新赔率复核后仍维持客胜，方向未发生改判。"
+        },
+        {
+          "at": "2026-12-25T21:37:26+08:00",
+          "stage": "latest",
+          "odds": {
+            "home": 2.08,
+            "draw": 3.15,
+            "away": 2.93
+          },
+          "primary": "客胜",
+          "candidatePrimary": "客胜",
+          "cover": "客胜，防主胜",
+          "confidence": 64,
+          "decisionMode": "bold-cold",
+          "bestScores": [
+            {
+              "score": "0-1",
+              "probability": 0.0749,
+              "script": "主方向脚本"
+            },
+            {
+              "score": "1-0",
+              "probability": 0.1168,
+              "script": "防冷脚本"
+            }
+          ],
+          "coldScores": [],
+          "overUnder": "小2.5球倾向",
+          "upsetScore": 0.66,
+          "accepted": true,
+          "reason": "最新赔率复核后仍维持客胜，方向未发生改判。"
         }
       ],
       "oddsInitial": {
@@ -1917,14 +1979,14 @@
         "away": 2.92
       },
       "oddsLatest": {
-        "home": 2.05,
+        "home": 2.08,
         "draw": 3.15,
-        "away": 2.99
+        "away": 2.93
       },
-      "oddsMovement": "相对初始：主胜不变 · 平局降0.10 · 客胜升0.07；较上次：主胜不变 · 平局降0.10 · 客胜升0.07",
+      "oddsMovement": "相对初始：主胜升0.03 · 平局降0.10 · 客胜升0.01；较上次：主胜升0.03 · 平局不变 · 客胜降0.06",
       "changeReason": "最新赔率复核后仍维持客胜，方向未发生改判。",
       "createdAt": "2026-12-24T14:10:43+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -2029,7 +2091,7 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
+        "at": "2026-12-25T21:37:26+08:00",
         "stage": "latest",
         "odds": {
           "home": 4.5,
@@ -2137,7 +2199,7 @@
       "oddsMovement": "相对初始：主胜升0.20 · 平局不变 · 客胜降0.03；较上次：主胜不变 · 平局不变 · 客胜不变",
       "changeReason": "最新赔率复核后仍维持客胜，方向未发生改判。",
       "createdAt": "2026-12-24T14:10:43+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -2243,7 +2305,7 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
+        "at": "2026-12-25T21:37:26+08:00",
         "stage": "latest",
         "odds": {
           "home": 2.0,
@@ -2351,7 +2413,7 @@
       "oddsMovement": "相对初始：主胜降0.03 · 平局不变 · 客胜升0.06；较上次：主胜不变 · 平局不变 · 客胜不变",
       "changeReason": "最新赔率复核后仍维持主胜，方向未发生改判。",
       "createdAt": "2026-12-24T14:10:43+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
@@ -2424,7 +2486,7 @@
         "decisionMode": "base",
         "analysis": "圆桌最后把主胜放在第一顺位，这是各席证据交叉后的选择，不是照抄任何一家公司的推荐。\n平局没有形成两席以上本地核心共识，反对方主要来自概率模型Agent、赔率参考Agent。Interwetten与500的平赔只记作参考票，不会单独把结论改成防平。\n落到执行层，联赛历史画像603场与Poisson比分矩阵把两个首选比分收敛到1-0、2-0；预期总进球2.43，对应小2.5球倾向。最终口径为主胜，信心76/100，爆冷压力约49.0%。\n阵容层面，暂无可量化阵容影响；当前没有足够可靠的新增伤停消息，系统不虚构球员结论。"
       },
-      "trackingStatus": "initial",
+      "trackingStatus": "steady",
       "initialAnalysis": {
         "at": "2026-12-25T13:52:41+08:00",
         "stage": "initial",
@@ -2457,8 +2519,8 @@
         "reason": "首次载入赛事，已保存初始赔率与初始研判。"
       },
       "latestAnalysis": {
-        "at": "2026-12-25T13:52:41+08:00",
-        "stage": "initial",
+        "at": "2026-12-25T21:37:26+08:00",
+        "stage": "latest",
         "odds": {
           "home": 1.49,
           "draw": 4.4,
@@ -2485,7 +2547,7 @@
         "overUnder": "小2.5球倾向",
         "upsetScore": 0.4899685248729887,
         "accepted": true,
-        "reason": "首次载入赛事，已保存初始赔率与初始研判。"
+        "reason": "最新赔率复核后仍维持主胜，方向未发生改判。"
       },
       "lockedAnalysis": null,
       "analysisTimeline": [
@@ -2532,9 +2594,9 @@
         "away": 4.15
       },
       "oddsMovement": "相对初始：主胜不变 · 平局不变 · 客胜不变；较上次：主胜不变 · 平局不变 · 客胜不变",
-      "changeReason": "首次载入赛事，已保存初始赔率与初始研判。",
+      "changeReason": "最新赔率复核后仍维持主胜，方向未发生改判。",
       "createdAt": "2026-12-25T13:52:41+08:00",
-      "updatedAt": "2026-12-25T13:52:41+08:00",
+      "updatedAt": "2026-12-25T21:37:26+08:00",
       "finalScore": "",
       "actualOutcome": "",
       "primaryHit": null,
